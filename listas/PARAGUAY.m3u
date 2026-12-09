@@ -1,0 +1,51 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="PY: ABC HD" tvg-logo="" group-title="PARAGUAY",PY: ABC HD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397000
+#EXTINF:-1 tvg-id="" tvg-name="PY: ABC SD" tvg-logo="" group-title="PARAGUAY",PY: ABC SD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397001
+#EXTINF:-1 tvg-id="" tvg-name="PY: C9N HD" tvg-logo="https://www.television.com.py/wp-content/uploads/2017/04/C9N-logo1.png" group-title="PARAGUAY",PY: C9N HD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397002
+#EXTINF:-1 tvg-id="" tvg-name="PY: C9N SD" tvg-logo="https://www.television.com.py/wp-content/uploads/2017/04/C9N-logo1.png" group-title="PARAGUAY",PY: C9N SD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397003
+#EXTINF:-1 tvg-id="" tvg-name="PY: Gen TV HD" tvg-logo="http://img.tvcl.xyz/paraguay/gen.png" group-title="PARAGUAY",PY: Gen TV HD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397004
+#EXTINF:-1 tvg-id="" tvg-name="PY: Gen TV SD" tvg-logo="" group-title="PARAGUAY",PY: Gen TV SD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397005
+#EXTINF:-1 tvg-id="" tvg-name="PY: La Tele HD (H265)" tvg-logo="http://img.tvcl.xyz/paraguay/latele.png" group-title="PARAGUAY",PY: La Tele HD (H265)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397006
+#EXTINF:-1 tvg-id="CableNoticias.co" tvg-name="Noticias PY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Noticias_PY.png" group-title="PARAGUAY",Noticias PY
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397007
+#EXTINF:-1 tvg-id="" tvg-name="PY: Paraguay TV HD (H265)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/10/Paraguay_TV_logo.png" group-title="PARAGUAY",PY: Paraguay TV HD (H265)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397008
+#EXTINF:-1 tvg-id="" tvg-name="PY: Paraguay TV SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/10/Paraguay_TV_logo.png" group-title="PARAGUAY",PY: Paraguay TV SD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397009
+#EXTINF:-1 tvg-id="" tvg-name="PY: Paravision (MOVIL)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Paravision_logo.png" group-title="PARAGUAY",PY: Paravision (MOVIL)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397010
+#EXTINF:-1 tvg-id="" tvg-name="Paravision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Paravision_logo.png" group-title="PARAGUAY",Paravision
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397011
+#EXTINF:-1 tvg-id="" tvg-name="PY: Paravision SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Paravision_logo.png" group-title="PARAGUAY",PY: Paravision SD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397012
+#EXTINF:-1 tvg-id="" tvg-name="PY: RPC HD (H265)" tvg-logo="http://img.tvcl.xyz/paraguay/rpc.png" group-title="PARAGUAY",PY: RPC HD (H265)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397013
+#EXTINF:-1 tvg-id="" tvg-name="PY: RPC SD" tvg-logo="http://img.tvcl.xyz/paraguay/rpc.png" group-title="PARAGUAY",PY: RPC SD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397014
+#EXTINF:-1 tvg-id="" tvg-name="PY: SNT" tvg-logo="http://img.tvcl.xyz/paraguay/snt.png" group-title="PARAGUAY",PY: SNT
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397015
+#EXTINF:-1 tvg-id="" tvg-name="PY: SNT SD" tvg-logo="http://img.tvcl.xyz/paraguay/snt.png" group-title="PARAGUAY",PY: SNT SD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397016
+#EXTINF:-1 tvg-id="" tvg-name="PY: Sur TV HD (H265)" tvg-logo="http://img.tvcl.xyz/paraguay/sur.png" group-title="PARAGUAY",PY: Sur TV HD (H265)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397017
+#EXTINF:-1 tvg-id="" tvg-name="PY: Telefuturo (MOVIL)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/LogoTFFlat.png" group-title="PARAGUAY",PY: Telefuturo (MOVIL)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397018
+#EXTINF:-1 tvg-id="" tvg-name="PY: Telefuturo HD (H265)" tvg-logo="http://img.tvcl.xyz/paraguay/telefuturo.png" group-title="PARAGUAY",PY: Telefuturo HD (H265)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397019
+#EXTINF:-1 tvg-id="" tvg-name="PY: Telefuturo SD" tvg-logo="http://img.tvcl.xyz/paraguay/telefuturo.png" group-title="PARAGUAY",PY: Telefuturo SD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397020
+#EXTINF:-1 tvg-id="" tvg-name="PY: Unicanal" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/06/Unicanal-en-vivo-Online.png" group-title="PARAGUAY",PY: Unicanal
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397021
+#EXTINF:-1 tvg-id="" tvg-name="PY: Unicanal HD" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/06/Unicanal-en-vivo-Online.png" group-title="PARAGUAY",PY: Unicanal HD
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397022
+#EXTINF:-1 tvg-id="" tvg-name="SP: PY: Tigo Sports Eventos 1 HD (Solo Eventos)" tvg-logo="https://is3-ssl.mzstatic.com/image/thumb/Purple114/v4/fa/a0/7a/faa07a42-94d6-e8ee-bb27-8755a5e77a42/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1200x630wa.png" group-title="PARAGUAY",SP: PY: Tigo Sports Eventos 1 HD (Solo Eventos)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397023
+#EXTINF:-1 tvg-id="" tvg-name="SP: PY: Tigo Sports Eventos 2 HD (Solo Eventos)" tvg-logo="https://is3-ssl.mzstatic.com/image/thumb/Purple114/v4/fa/a0/7a/faa07a42-94d6-e8ee-bb27-8755a5e77a42/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1200x630wa.png" group-title="PARAGUAY",SP: PY: Tigo Sports Eventos 2 HD (Solo Eventos)
+http://link123.lat:8080/9894581701/vmym3bbr79BU/397024

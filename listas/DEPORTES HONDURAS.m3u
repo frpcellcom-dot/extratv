@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="SP: HN: TDTV" tvg-logo="http://logos.ti7an.net/logos/LAT_centroamerica/tdtv.png" group-title="DEPORTES HONDURAS",SP: HN: TDTV
+http://link123.lat:8080/9894581701/vmym3bbr79BU/398237
+#EXTINF:-1 tvg-id="" tvg-name="SP: HN: TDTV+" tvg-logo="http://logos.ti7an.net/logos/LAT_centroamerica/tdtv+.png" group-title="DEPORTES HONDURAS",SP: HN: TDTV+
+http://link123.lat:8080/9894581701/vmym3bbr79BU/398238
+#EXTINF:-1 tvg-id="" tvg-name="SP: HN: Tigo Sports" tvg-logo="http://logos.ti7an.net/logos/LAT_centroamerica/tigo_sport.png" group-title="DEPORTES HONDURAS",SP: HN: Tigo Sports
+http://link123.lat:8080/9894581701/vmym3bbr79BU/398239
+#EXTINF:-1 tvg-id="" tvg-name="SP: HN: TVC Deportes" tvg-logo="http://logos.ti7an.net/logos/LAT_centroamerica/deportes_tvc.png" group-title="DEPORTES HONDURAS",SP: HN: TVC Deportes
+http://link123.lat:8080/9894581701/vmym3bbr79BU/398240
